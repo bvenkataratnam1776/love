@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #Marry{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items:center ;
+            height: 100vh;
+            position: relative;
+            background-image: url("image (1).jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        
+            
+
+        }
+        #Prompt{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items:center ;
+            
+    
+        }
+        button{
+            margin-top: 0px;
+            border-radius: 10px;
+            padding: 10px;
+            width: 100px;
+            cursor: pointer;
+            background-color:blue;
+            color: whitesmoke;
+            
+        }
+        #love{
+            position: absolute;
+            position: fixed;
+            text-align: center;
+            color: white;
+            font-size: 100px;
+            top:300px;
+        }
+        #question{
+            margin-bottom: 30px;
+            padding: 0px;
+        }
+       
+    </style>
+</head>
+<body>
+    <div id="Marry">  
+        <img id="image" src="https://media.tenor.com/7lcC730tXI4AAAAM/kogumachan-hide-and-seek.gif">  
+        
+    <div id="Prompt">
+         <h1 id="question">Will you Marry Me??</h1>
+        <div id="ans">
+        <button style="margin-right: 20px;" onclick="baby()">Yes</button>
+        <button style="background-color: red;">No</button>
+        </div>
+        </div>
+    </div>
+    <script>
+        function baby(){
+            let a=document.getElementById("image")
+            let b=document.getElementById("question")
+            let c=document.getElementById("Prompt")
+            a.src="https://www.gifcen.com/wp-content/uploads/2022/05/heart-gif-7.gif"
+            b.style.display="none";
+            c.style.display="none";
+            
+            let d=document.createElement("h1")
+            d.id="love"
+            d.innerHTML="I Love You....❤️💕"
+            document.getElementById("Marry").appendChild(d)
+        }
+    </script>
+</body>
+</html>
